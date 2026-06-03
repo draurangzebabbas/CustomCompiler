@@ -1,0 +1,15 @@
+! myprogram1.txt - Loop and arithmetic example !
+program
+var i
+var total
+start
+  let i = 0 ,
+  let total = 0 ,
+  iter (i < 5)
+    start
+      let total = (total + i) ,
+      let i = (i + 1) ,
+    end ,
+  ,
+  print total ,
+end

@@ -1,0 +1,6 @@
+! myerroneousprogram1.txt - Semantic Error: using undeclared variable !
+program
+start
+  let x = 10 ,
+  print x ,
+end

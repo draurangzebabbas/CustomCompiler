@@ -1,0 +1,7 @@
+! myerroneousprogram2.txt - Syntax Error: missing comma at end of statement !
+program
+var num
+start
+  let num = 42
+  print num ,
+end
